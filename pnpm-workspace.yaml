@@ -18,9 +18,9 @@ catalogs:
   dev:
     oxfmt: 0.76.0
     oxlint: 1.91.0
-    oxlint-tsgolint: 7.0.2005
+    oxlint-tsgolint: 7.0.2008
     typescript: 7.0.2
     vite: 8.3.5
 
   types:
-    "@types/node": 26.6.6
+    "@types/node": 26.6.7
