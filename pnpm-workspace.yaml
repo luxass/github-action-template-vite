@@ -16,8 +16,8 @@ catalogs:
     "@actions/core": 3.0.1
 
   dev:
-    oxfmt: 0.76.0
-    oxlint: 1.91.0
+    oxfmt: 0.80.0
+    oxlint: 1.95.0
     oxlint-tsgolint: 7.0.2008
     typescript: 7.0.2
     vite: 8.3.5
