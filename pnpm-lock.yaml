@@ -204,8 +204,8 @@ catalogs:
       version: 3.0.1
   types:
     '@types/node':
-      specifier: 26.6.7
-      version: 26.6.7
+      specifier: 26.6.10
+      version: 26.6.10
 
 importers:
 
@@ -217,7 +217,7 @@ importers:
     devDependencies:
       '@types/node':
         specifier: catalog:types
-        version: 26.6.7
+        version: 26.6.10
       oxfmt:
         specifier: catalog:dev
         version: 0.80.0
@@ -232,7 +232,7 @@ importers:
         version: 7.0.2
       vite:
         specifier: catalog:dev
-        version: 8.3.8(@types/node@26.6.7)
+        version: 8.3.8(@types/node@26.6.10)
 
 packages:
 
@@ -648,8 +648,8 @@ packages:
   '@tybys/wasm-util@0.10.5':
     resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
 
-  '@types/node@26.6.7':
-    resolution: {integrity: sha512-tovuRfrUILu6v46bMG+BgXxMvsqPBx2WO2as8Rpln+JTff1dbexMtAM4KFTejmL0axsnSWViCW7MecUQpLuBRA==}
+  '@types/node@26.6.10':
+    resolution: {integrity: sha512-WJuPHoGB8WNQuTksNF7SOQpnH02PXeDYz4iueWbBT6/hTWnShY5F3T/hoJA3fY9+uYReDZ7pyTKKx83jQa7aGg==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -1225,7 +1225,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@types/node@26.6.7':
+  '@types/node@26.6.10':
     dependencies:
       undici-types: 8.9.0
 
@@ -1478,7 +1478,7 @@ snapshots:
 
   undici@6.24.1: {}
 
-  vite@8.3.8(@types/node@26.6.7):
+  vite@8.3.8(@types/node@26.6.10):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -1486,5 +1486,5 @@ snapshots:
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.7
+      '@types/node': 26.6.10
       fsevents: 2.3.3
