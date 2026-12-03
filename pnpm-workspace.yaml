@@ -23,4 +23,4 @@ catalogs:
     vite: 8.3.8
 
   types:
-    "@types/node": 26.6.7
+    "@types/node": 26.6.10
