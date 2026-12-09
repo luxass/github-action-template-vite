@@ -1,6 +1,6 @@
 ignoreScripts: true
 catalogMode: prefer
-minimumReleaseAge: 5760 # 4 days in minutes
+minimumReleaseAge: 7200 # 5 days in minutes
 trustPolicy: no-downgrade
 strictDepBuilds: true
 blockExoticSubdeps: true
@@ -16,11 +16,11 @@ catalogs:
     "@actions/core": 3.0.1
 
   dev:
-    oxfmt: 0.80.0
-    oxlint: 1.95.0
-    oxlint-tsgolint: 7.0.2008
+    oxfmt: 0.81.0
+    oxlint: 1.96.0
+    oxlint-tsgolint: 7.0.2009
     typescript: 7.0.2
-    vite: 8.3.8
+    vite: 8.4.1
 
   types:
-    "@types/node": 26.6.10
+    "@types/node": 26.6.11
