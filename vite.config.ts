@@ -5,7 +5,7 @@ export default defineConfig({
     minify: false,
     target: "node24",
     ssr: true,
-    rollupOptions: {
+    rolldownOptions: {
       input: ["src/index.ts"],
       output: {
         entryFileNames: "index.mjs",
