@@ -1,26 +1,23 @@
 ignoreScripts: true
 catalogMode: prefer
-minimumReleaseAge: 5760 # 4 days in minutes
+minimumReleaseAge: 7200
 trustPolicy: no-downgrade
 strictDepBuilds: true
 blockExoticSubdeps: true
 
 onlyBuiltDependencies:
   - esbuild
-minimumReleaseAgeExclude:
-  # Renovate security update: pnpm@11.8.0 || 11.11.0
-  - pnpm@11.8.0 || 11.11.0
 
 catalogs:
   runtime:
     "@actions/core": 3.0.1
 
   dev:
-    oxfmt: 0.80.0
-    oxlint: 1.95.0
-    oxlint-tsgolint: 7.0.2008
-    typescript: 7.0.2
-    vite: 8.3.8
+    oxfmt: 0.83.0
+    oxlint: 1.98.0
+    oxlint-tsgolint: 7.1.2000
+    typescript: 7.1.2
+    vite: 8.4.4
 
   types:
-    "@types/node": 26.6.10
+    "@types/node": 26.6.12
